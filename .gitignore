@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+venv_quant/
+.venv/
+ENV/
+env/
+ActiveState.venv
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
+
+# Environments & Secret variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Database caches & local data
+quant_local.db
+postgres_data/
+qdrant_storage/
+
+# Asset caches (avoid uploading heavy data/models)
+data/*.parquet
+data/*.csv
+models/*.gguf
+temp_strategies/strategy_*.py
+research_outputs/research_*.json
+research_outputs/*.json
+
+# Next.js Node & build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/package-lock.json
+
+# IDE / Operating System
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
